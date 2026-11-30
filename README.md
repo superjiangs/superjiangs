@@ -7,13 +7,13 @@
 
 ---
 
-#### ⚡ Focus & Open-Source Tracks
+#### ⚡ Flagship Open-Source Projects
 
-| Track | What We Ship |
+| Track | Repository & Focus |
 | :--- | :--- |
-| **🎬 Cinematic Web & 3D** | Zero-paywall **Three.js / WebGL / Shader** playable worlds & high-converting 3D landing pages → [**`cinematic-web`**](https://github.com/superjiangs/cinematic-web) |
-| **🤖 AI Agents & DevTools** | Autonomous coding workflows, MCP servers, self-hosted LLM workspaces & cost-saving skills |
-| **⛓️ Web3 & Quant Systems** | EVM / Solana on-chain indexers, DEX & prediction-market orderbook bots, DeFi protocol frontends |
+| **🎬 Cinematic Web & 3D** | [**`cinematic-web`**](https://github.com/superjiangs/cinematic-web) — Zero-paywall **Three.js / WebGL / Shader** playable worlds & 3D landing pages |
+| **⛓️ Web3 & Quant Systems** | [**`onchain-quant-kit`**](https://github.com/superjiangs/onchain-quant-kit) — Prediction-market pair-arbitrage math, funding spread scanner & Solana PnL verifier |
+| **🤖 AI Agents & DevTools** | [**`agent-craft`**](https://github.com/superjiangs/agent-craft) — Production **Claude Code & Cursor** skills, `opusplan` cost guardrails & MCP sandboxes |
 
 ---
 
